@@ -28,6 +28,11 @@ Que con un tema y un país salga una propuesta de calendario de publicaciones pa
 <!-- Se completa en el camino: con qué se construye, qué se descartó y por qué. -->
 - Es un MVP para probar rápido, con stack sencillo y de bajo costo.
 - Hace falta login y una base de datos para guardar la información de los clientes.
+- (2026-12-02) Login y base de datos con Supabase, plan gratis para empezar. Pro es USD 25 por mes si hace falta. Se descartó armarlos por separado porque Supabase trae las dos cosas juntas.
+- (2026-12-02) Búsquedas de Google: postularse a la API alpha de Google Trends y, mientras tanto, probar un servicio de terceros (SerpApi o DataForSEO). Pendiente verificar precios.
+- (2026-12-02) Noticias: Currents, porque permite uso comercial en el plan gratis (con atribución y enlace a la nota). Se descartaron GNews, NewsData.io y NewsAPI por restringir el uso comercial o de producción en el plan gratis.
+- (2026-12-02) Cruce y armado del calendario: una API de modelo de lenguaje (puede ser la de Claude), que se paga por uso.
+- (2026-12-02) Alojamiento de la web: sin decidir. Hay que confirmar que el plan elegido permita uso comercial.
 
 ## Preguntas abiertas
 - ¿Qué formato tiene el calendario? (por ejemplo, cuadro de lunes a domingo con día, canal, formato y título)
@@ -36,3 +41,5 @@ Que con un tema y un país salga una propuesta de calendario de publicaciones pa
 - ¿Se guardan y se pueden volver a ver los calendarios pasados, o alcanza con generar uno nuevo cada lunes?
 - ¿Cuántas marcas o clientes manejan hoy y en cuántos países?
 - ¿Alcanza con español o también hacen falta otros idiomas?
+- La API de Google Trends devuelve el interés de búsqueda de términos que le indicamos, no una lista de «lo más buscado». ¿De dónde salen los términos de partida? (por ejemplo, del rubro del cliente o de sugerencias de búsqueda)
+- ¿Cada cuánto exportamos los datos de clientes como respaldo? El plan gratis de Supabase no incluye backups y pausa los proyectos tras 1 semana sin uso.
